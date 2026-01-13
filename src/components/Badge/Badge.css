@@ -8,19 +8,19 @@
 
 .badge--small {
   font-size: 10px;
-  padding: 4px 8px;
+  padding: 4px 12px;
   border-radius: 4px;
 }
 
 .badge--medium {
   font-size: 12px;
-  padding: 6px 12px;
+  padding: 6px 16px;
   border-radius: 6px;
 }
 
 .badge--large {
   font-size: 14px;
-  padding: 8px 16px;
+  padding: 8px 14px;
   border-radius: 8px;
 }
 
